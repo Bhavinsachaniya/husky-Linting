@@ -14,8 +14,8 @@ Husky is configured to run tests before every commit. If the tests fail, the com
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
-   cd <repository-directory>
+   git clone https://github.com/Bhavinsachaniya/husky-Linting
+   cd husky-Linting
    ```
 
 2. Install dependencies:
